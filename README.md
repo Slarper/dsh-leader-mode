@@ -107,7 +107,7 @@ plugin_manager action=remove_bundle target=@local/dsh-leader-mode
 | `cordis.patch.yml` | 实际内容：插入 `preset-leader`（`config.id: leader`） |
 | `index.js` | 空模块；仅说明本包是 patch-only bundle，不注册运行时 API |
 | `README.md` | 本文档 |
-| `LICENSE` | MIT |
+| `LICENSE` | AGPL-3.0 |
 
 ### preset 定义
 
@@ -235,4 +235,4 @@ silent or timed-out child.
 
 ## License
 
-[MIT](./LICENSE) © 2026 Slarper
+[AGPL-3.0](./LICENSE) © 2026 Slarper
