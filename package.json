@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-leader-mode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Adds a delegation-only Leader Agent Preset: no shell or file tools, children run the standard preset.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "listedByDefault": true
+    }
+  }
+}

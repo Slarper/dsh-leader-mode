@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+
+# Logs and temp files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Build / coverage artifacts
+dist/
+build/
+coverage/
+.cache/
+
+# DSH profile / session data
+.dsh/
